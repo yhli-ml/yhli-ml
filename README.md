@@ -12,15 +12,15 @@ Ph.D. student at [The University of Tokyo](https://www.u-tokyo.ac.jp/en/), advis
 <!--START_SECTION:waka-->
 
 ```python
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-Total Time: 25 hrs 45 mins
+Total Time: 38 hrs 12 mins
 
-Python     22 hrs 38 mins        █████████████████████░░░░   84.59 %
-Markdown   2 hrs 5 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 %
-Text       1 hr 2 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 %
-Other      1 hr                  █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 %
-Bash       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Python     26 hrs 40 mins        ████████████████░░░░░░░░░   64.45 %
+Markdown   10 hrs 23 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.10 %
+Other      3 hrs 11 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 %
+Text       1 hr 5 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
+Bash       2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
 ```
 
 <!--END_SECTION:waka-->
